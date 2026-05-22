@@ -1,0 +1,23 @@
+h1{
+    background-color:darkblue;
+    color: aliceblue;
+    text-align: center;
+}
+#sai{
+    text-align: center;
+    height: 50px;
+}
+input{
+    width: 250px;
+}
+select{
+    width: 250px;
+}
+p{
+    color: red;
+}
+.dark{
+    background-color: black;
+
+}
+

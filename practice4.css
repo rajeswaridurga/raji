@@ -1,0 +1,98 @@
+.image-container{
+     display:flex;
+    flex-direction:row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+img{
+    height:150px;
+    width:170px;
+}
+
+h1{
+    background-color:red;
+    color:white;
+}
+
+.main-container{
+    display: flex;
+    gap:10px;
+    flex-direction:center;
+}
+.main-container{
+    background-image:url("image3.png");
+    background-size:cover;
+    background-repeat:no-repeat;
+    height:300px;
+    width:300px;
+    margin:20px;
+}
+
+
+.apple{
+    background-color: aqua;
+    height:200px;
+    width: 50px;
+}
+.banana{
+    background-color: gold;
+    height:200px;
+    width:50px;
+}
+.mango{
+    background-color: hotpink;
+    height:200px;
+    width:50px;
+}
+.grapes{
+    background-color: blueviolet;
+    height:200px;
+    width:50px;
+}
+
+.guava{
+    background-color: coral;
+    height:200px;
+    width:50px;
+}
+.container{
+    background-color: darkblue;
+    height:300px;
+    width:300px;
+    gap:20px;
+    flex-direction:row;
+}
+
+.container{
+    display:flex;
+    gap:10px;
+    flex-direction:center ;
+}
+
+.potato{
+    background-image:linear-gradient(red,yellow,green);
+    display:flex;
+    flex-direction:row;
+    height:200px;
+    width:100px;
+}
+
+.tamato{
+    background-image:radial-gradient(hotpink,lightgreen,white);
+    display:flex;
+    flex-direction:row;
+    height:200px;
+    width:100px;
+}
+
+.brinjal{
+    background-image:linear-gradient(darkblue,orange,black);
+    display:flex;
+    flex-direction:row;
+    height:200px;
+    width:100px;
+}
+
+
+

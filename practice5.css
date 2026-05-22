@@ -1,0 +1,124 @@
+.one{
+    border:dashed;
+    background-color: aquamarine;
+    color:azure;
+    width:80px; 
+    height:100px;  
+}
+.two{
+    border:dotted;
+    background-color: darksalmon;
+    color:white;
+    width:80px;
+    height:100px;
+}
+.three{
+    border:solid;
+    background-color: aqua ;
+    color:white;
+    width:80px;
+    height:100px;
+}
+#nagu{
+    display:flex;
+   flex-direction: row;
+     justify-content: center;
+    background-color: greenyellow;
+    position:fixed;
+    font-size :25px;
+    font-style:italic;
+    gap:290px;
+    width:100%;
+    color:blue;
+}
+
+
+#pen{
+    background-color:red;
+    flex-direction: row;
+    height:30px;
+    padding:20px;
+    margin:10px;
+    font-size :15px;
+    text-align: center;
+    position: relative;
+    top:20px;
+    bottom: 30px;
+
+}
+
+
+.jyothi{
+    height:90px;
+    width:90px;
+    margin:20px;
+    border-radius:90px;
+    position: sticky;
+   
+}
+
+.mouni{
+    background-color: green;
+    padding:20px;
+    margin:20px;
+    text-align:center;
+    font-style:italic;
+    font-size:18px ;
+}
+h1{
+    color:white;
+}
+.sai{
+    background-color: darkblue;
+    text-align:center;
+    height:200px;
+    padding:5px;
+    margin:20px;
+    color:white;
+    display:inline-block;
+    position: relative;
+    bottom: 10px;
+
+}
+
+.durga{
+    background-color: cyan;
+    height:150px;
+    text-align:center;
+    color:white;
+    padding:5px;
+    margin:20px;
+    left: 30px;
+    position: absolute;
+}
+h2{
+    color:black;
+}
+
+h3{
+    color:black;
+}
+
+.Main-container{
+width:100%;
+text-align: center;
+background-color:yellow;
+}
+
+.raji{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    justify-content:center;
+}
+#varalakshmi{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    justify-content:center;
+}
+    
+.Main-container{
+    display:flex;
+    flex-direction:row;
+}

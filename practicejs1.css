@@ -1,0 +1,10 @@
+.one{
+    background-image: url(image13.png);
+    background-repeat: no-repeat;
+    height: 400px;
+    text-align: center;
+}
+h2{ 
+    color:red;
+    text-align: center;
+}

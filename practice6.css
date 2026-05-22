@@ -1,0 +1,34 @@
+.one{
+    background-color: cadetblue;
+    display:block;
+    height: 100px;
+    width: 100px;
+}
+.two{
+    background-color: coral;
+    display: inline;
+    height: 100px;
+    width: 100px;
+
+}
+.three{
+    background-color: darkblue;
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+}
+.image-container{
+    background-image:url("image.png");
+    background-repeat:no-repeat;
+    width: 800px;
+    height: 400px;
+    color: white;
+    text-align: center;
+}
+.four{
+    background-color: yellow;
+}
+.five{
+    text-align: left;
+}
+

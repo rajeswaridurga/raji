@@ -1,0 +1,30 @@
+.one{
+    background-image: url(image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80px;
+    width: 100px;
+    align-items: center;
+    justify-content: center;
+    opacity:0.5;
+    gap: 20px;
+
+}
+.two{
+    display: flex;
+    flex-direction: column;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    align-items: center;
+    background-color: red;
+    color: azure;
+     height: 80px;
+    width: 100px;
+    box-shadow: 20px 30px 50px aqua;
+
+}
+.three{
+    text-shadow: 5px 6px 2px green;
+    color: azure;
+    font-size: 20px;
+}

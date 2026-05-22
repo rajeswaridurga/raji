@@ -1,0 +1,66 @@
+.one{
+    background-color: yellow;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    color:black;
+}
+.three{
+    background-color: coral;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+}
+.four{
+    background-color: darkseagreen;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+  
+}
+.five{
+    background-color:deeppink;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+}
+.six{
+    background-color: chartreuse;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+}
+.seven{
+    background-color: darkviolet;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+}
+.eight{
+    background-color: hotpink;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:20px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+}
+.ten{
+    background-color: darkblue;
+    color: white;
+}

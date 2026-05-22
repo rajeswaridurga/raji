@@ -1,0 +1,24 @@
+
+img{
+    height:200px;
+    width: 50%;
+}
+.one{
+    background-color: aquamarine; 
+     display: grid;
+    grid-template-columns: 1fr 1fr ; 
+    margin: 10px;
+}
+.five{
+    background-color: aquamarine; 
+     display: grid;
+    grid-template-columns: 1fr 1fr ; 
+    margin: 10px;
+
+}
+.six{
+    background-color: aquamarine; 
+     display: grid;
+    grid-template-columns: 1fr 1fr ; 
+    margin: 10px;
+}

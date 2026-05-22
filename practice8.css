@@ -1,0 +1,46 @@
+.parrot{
+    background-color: chartreuse;
+    color: azure;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:" header header header"
+    "mid-sec mid-sec mid-sec" "footer footer footer";
+    gap:20px;
+
+}
+
+.notes1{
+    background-color: darkcyan;
+    color: white;
+    grid-area: header;
+}
+.notes2{
+    background-color: deeppink;
+    color: azure;
+    grid-area: footer;
+}
+.notes3{
+    background-color:red ;
+    color: azure;
+    grid-area:mid-sec;
+}
+div:nth-child(2){
+    background-color: darksalmon;
+    color: azure;
+    grid-area: footer;
+}
+div:nth-of-type(3){
+    background-color: blue;
+    color: azure;
+    grid-area: mid-sec;
+}
+.four:visited{
+    background-color: darkseagreen;
+}
+.rajeswari{
+    background-color: aqua;
+}
+p:hover{
+    background-color: aquamarine;
+}
+
