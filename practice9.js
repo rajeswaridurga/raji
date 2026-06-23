@@ -76,16 +76,18 @@ else{
     alert("form submitted successfully")
 }
 }
-function resetform(){
+let news=document.getElementById("dot_1")
 let firstname1=document.getElementById("fname").value;
 let surname1=document.getElementById("four").value;
 let email1=document.getElementById("email").value;
 let password1=document.getElementById("three").value;
-if(firstname1!=""&&surname1!=""&&  email1!="" && password1!="")
-{
-    alert("empty");
+news.addEventListener("reset",reset);
+function reset(){
+if(firstname1!=""||surname1 !=""||email1 !=""|| password1 !=""){
+
+    alert("all cleared");
 }
 else{
-    alert("all")
+    alert("empty")
 }
 }
